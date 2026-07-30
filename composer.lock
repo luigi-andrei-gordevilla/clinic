@@ -1,0 +1,54 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "9c945b89566a1fd05ddef7c3df1cc336",
+    "packages": [
+        {
+            "name": "liquidedge-app/phpqrcode",
+            "version": "1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/ryno-liquidedge/phpqrcode.git",
+                "reference": "1590c381158bd7210c5e82f1d5081182dff1a296"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ryno-liquidedge/phpqrcode/zipball/1590c381158bd7210c5e82f1d5081182dff1a296",
+                "reference": "1590c381158bd7210c5e82f1d5081182dff1a296",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.3"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "qrlib.php"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "description": "A PHP class to generate QR Code. Fork of t0k4rt/phpqrcode with composer support ",
+            "homepage": "https://github.com/ryno-liquidedge/phpqrcode",
+            "keywords": [
+                "php",
+                "qrcode"
+            ],
+            "support": {
+                "source": "https://github.com/ryno-liquidedge/phpqrcode/tree/1.0.2"
+            },
+            "time": "2024-01-17T14:45:54+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}
